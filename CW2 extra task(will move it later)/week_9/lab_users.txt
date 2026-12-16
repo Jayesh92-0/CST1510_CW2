@@ -1,0 +1,2 @@
+alice,$2b$12$ajbmTwo1vFIDUqKjb9GVtObjqUfm./dw2z7NDs7RjH0bS/17QlZzK
+bob,$2b$12$DIOPRY4P7tXR8fFCzw.vYOVzGq7sVsYdo5wdE892XDt77Vpw8ONEq

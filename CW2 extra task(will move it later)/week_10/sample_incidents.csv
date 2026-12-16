@@ -1,0 +1,4 @@
+incident_id,severity,category,status,description
+1,High,Phishing,Open,Suspicious email asking staff to reset their passwords
+2,Critical,Ransomware,In Progress,Files on the finance server encrypted with a ransom note
+3,Low,Policy,Closed,Employee installed unapproved software on a work laptop
